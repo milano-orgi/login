@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./register.css" />
+  </head>
+  <body>
+    <div class="container">
+      <section>
+        <img class="logo" src="/img/logo.svg" alt="" />
+        <h3 class="tittle">Welcome Back</h3>
+        <p class="sign">Sign in to your account</p>
+        <form id="form">
+          <div class="input-sec">
+            <img class="input-icon" src="/img/profile-icon.svg" alt="" />
+            <input class="name" type="text" placeholder="Full name" required />
+          </div>
+          <div class="input-sec">
+            <img class="input-icon" src="/img/email-icon.svg" alt="" />
+            <input
+              class="email"
+              type="email"
+              placeholder="Email address"
+              required />
+          </div>
+          <div class="input-sec password-sec">
+            <img class="input-icon" src="/img/pass-icon.svg" alt="" />
+            <input
+              class="password"
+              type="password"
+              placeholder="Password (min 6 characters)"
+              required />
+          </div>
+          <button class="submit" type="submit">Login</button>
+        </form>
+        <img src="/img/or.svg" alt="" />
+        <button class="chrome">
+          <img src="/img/chrome.svg" alt="" />Login with Google
+        </button>
+        <p class="regis">
+          Already have an account? <a href="/index.html">Log in</a>
+        </p>
+      </section>
+    </div>
+    <script type="module" src="./register.js"></script>
+  </body>
+</html>
